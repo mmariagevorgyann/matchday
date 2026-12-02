@@ -1,0 +1,25 @@
+{
+  "combine": [
+    { "odds": [185], "total": 185 },
+    { "odds": [185, 210], "total": 389 },
+    { "odds": [150, 150, 150], "total": 338 },
+    { "odds": [101, 101], "total": 102 },
+    { "odds": [333, 275, 190, 145], "total": 2523 },
+    { "odds": [1250, 840], "total": 10500 }
+  ],
+  "potentialReturn": [
+    { "stake": 1000, "total": 185, "return": 1850 },
+    { "stake": 333, "total": 389, "return": 1295 },
+    { "stake": 1, "total": 150, "return": 1 },
+    { "stake": 50000, "total": 2523, "return": 1261500 }
+  ],
+  "settle": [
+    { "stake": 1000, "selections": [["won", 185]], "status": "won", "payout": 1850 },
+    { "stake": 1000, "selections": [["lost", 185]], "status": "lost", "payout": 0 },
+    { "stake": 1000, "selections": [["won", 185], ["lost", 210]], "status": "lost", "payout": 0 },
+    { "stake": 1000, "selections": [["won", 185], ["open", 210]], "status": "open", "payout": 0 },
+    { "stake": 1000, "selections": [["won", 185], ["void", 210]], "status": "won", "payout": 1850 },
+    { "stake": 1000, "selections": [["void", 185], ["void", 210]], "status": "void", "payout": 1000 },
+    { "stake": 2500, "selections": [["won", 150], ["won", 150], ["won", 150]], "status": "won", "payout": 8450 }
+  ]
+}

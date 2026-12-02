@@ -1,0 +1,10 @@
+.DS_Store
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.db
+# Node / Expo (see app/.gitignore)
+node_modules/
